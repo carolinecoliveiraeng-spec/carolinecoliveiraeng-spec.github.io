@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mobile application QA testing case study by Caroline Oliveira.">
+    <title>Mobile App QA Testing | Caroline Oliveira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">CO<span>.</span></a>
+
+    <nav>
+        <a href="index.html#about" data-en="About" data-pt="Sobre">About</a>
+        <a href="index.html#expertise" data-en="Expertise" data-pt="Competências">Expertise</a>
+        <a href="index.html#projects" data-en="Projects" data-pt="Projetos">Projects</a>
+        <a href="index.html#contact" data-en="Contact" data-pt="Contato">Contact</a>
+    </nav>
+
+    <button id="languageButton" onclick="toggleLanguage()">PT</button>
+</header>
+
+<main>
+    <section class="hero">
+        <p class="eyebrow" data-en="QA CASE STUDY / PROJECT 01"
+           data-pt="ESTUDO DE CASO QA / PROJETO 01">
+           QA CASE STUDY / PROJECT 01
+        </p>
+
+        <h1>Mobile App <span>QA Testing.</span></h1>
+
+        <h2 data-en="Functional Testing · Usability · Bug Reporting"
+            data-pt="Testes Funcionais · Usabilidade · Relatórios de Bugs">
+            Functional Testing · Usability · Bug Reporting
+        </h2>
+
+        <p class="intro"
+           data-en="A practical case study demonstrating my approach to mobile application testing, issue identification and quality reporting."
+           data-pt="Um estudo de caso prático que demonstra minha abordagem aos testes de aplicativos móveis, identificação de problemas e documentação da qualidade.">
+           A practical case study demonstrating my approach to mobile application testing, issue identification and quality reporting.
+        </p>
+
+        <a href="index.html#projects" class="button"
+           data-en="← Back to projects"
+           data-pt="← Voltar aos projetos">
+           ← Back to projects
+        </a>
+    </section>
+
+    <section class="section">
+        <p class="eyebrow" data-en="01 / PROJECT OVERVIEW" data-pt="01 / VISÃO GERAL DO PROJETO">01 / PROJECT OVERVIEW</p>
+
+        <h2 data-en="Understanding the application."
+            data-pt="Conhecendo o aplicativo.">
+            Understanding the application.
+        </h2>
+
+        <p data-en="The objective was to evaluate a mobile application from the user's perspective, checking its main features, navigation, forms and overall functionality."
+           data-pt="O objetivo foi avaliar um aplicativo móvel sob a perspectiva do usuário, verificando suas principais funcionalidades, navegação, formulários e funcionamento geral.">
+           The objective was to evaluate a mobile application from the user's perspective, checking its main features, navigation, forms and overall functionality.
+        </p>
+    </section>
+
+    <section class="section">
+        <p class="eyebrow" data-en="02 / TESTING SCOPE" data-pt="02 / ESCOPO DOS TESTES">02 / TESTING SCOPE</p>
+
+        <h2 data-en="What was tested." data-pt="O que foi testado.">
+            What was tested.
+        </h2>
+
+        <div class="cards">
+            <article class="card">
+                <h3 data-en="Navigation" data-pt="Navegação">Navigation</h3>
+                <p data-en="Home screen, menus and application navigation."
+                   data-pt="Tela inicial, menus e navegação do aplicativo.">
+                   Home screen, menus and application navigation.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3 data-en="Application Flow" data-pt="Fluxo de Solicitação">Application Flow</h3>
+                <p data-en="Eligibility, application form, document upload and confirmation."
+                   data-pt="Elegibilidade, formulário, envio de documentos e confirmação.">
+                   Eligibility, application form, document upload and confirmation.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3 data-en="Support & Settings" data-pt="Suporte e Configurações">Support & Settings</h3>
+                <p data-en="FAQs, contact links, language settings and notification controls."
+                   data-pt="Perguntas frequentes, links de contato, idiomas e controles de notificações.">
+                   FAQs, contact links, language settings and notification controls.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section">
+        <p class="eyebrow" data-en="03 / TEST ENVIRONMENT" data-pt="03 / AMBIENTE DE TESTES">03 / TEST ENVIRONMENT</p>
+
+        <h2 data-en="Testing setup." data-pt="Configuração dos testes.">
+            Testing setup.
+        </h2>
+
+        <div class="cards">
+            <article class="card">
+                <h3>Platform</h3>
+                <p>iOS</p>
+            </article>
+
+            <article class="card">
+                <h3>Device</h3>
+                <p>iPhone 17</p>
+            </article>
+
+            <article class="card">
+                <h3>Approach</h3>
+                <p data-en="Manual exploratory testing"
+                   data-pt="Testes exploratórios manuais">
+                   Manual exploratory testing
+                </p>
+            </article>
+        </div>
+    </section>
+
+    
+<section class="section">
+    <p class="eyebrow" data-en="04 / FINDINGS" data-pt="04 / RESULTADOS">
+        04 / FINDINGS
+    </p>
+
+    <h2 data-en="Issues identified." data-pt="Problemas identificados.">
+        Issues identified.
+    </h2>
+
+    <article class="card">
+        <span>QA-001 · HIGH SEVERITY</span>
+
+        <h3 data-en="Application Tracking Crash"
+            data-pt="Falha no rastreamento da solicitação">
+            Application Tracking Crash
+        </h3>
+
+        <p data-en="The application closed unexpectedly and returned to the iPhone home screen after the user entered the test email and passport number and tapped Track Application."
+           data-pt="O aplicativo fechou inesperadamente e retornou à tela inicial do iPhone após a inserção do e-mail e número de passaporte de teste e o toque em Rastrear Solicitação.">
+            The application closed unexpectedly and returned to the iPhone home screen after the user entered the test email and passport number and tapped Track Application.
+        </p>
+
+        <p data-en="Expected result: the application should display the application status or an appropriate error message."
+           data-pt="Resultado esperado: o aplicativo deveria exibir o status da solicitação ou uma mensagem de erro apropriada.">
+            Expected result: the application should display the application status or an appropriate error message.
+        </p>
+    </article>
+
+    <article class="card">
+        <span>QA-002 · MEDIUM SEVERITY</span>
+
+        <h3 data-en="Notification Toggle Unresponsive"
+            data-pt="Botão de notificações sem resposta">
+            Notification Toggle Unresponsive
+        </h3>
+
+        <p data-en="The notification toggle did not respond to touch. No notification permission request appeared on the device during testing."
+           data-pt="O botão de notificações não respondeu ao toque. Nenhuma solicitação de permissão para notificações apareceu no dispositivo durante o teste.">
+            The notification toggle did not respond to touch. No notification permission request appeared on the device during testing.
+        </p>
+
+        <p data-en="Expected result: the toggle should respond appropriately and request system permission when necessary."
+           data-pt="Resultado esperado: o botão deveria responder adequadamente e solicitar a permissão do sistema quando necessário.">
+            Expected result: the toggle should respond appropriately and request system permission when necessary.
+        </p>
+    </article>
+
+    <article class="card">
+        <span>QA-003 · LOW SEVERITY</span>
+
+        <h3 data-en="App Information Item Unresponsive"
+            data-pt="Item de informações do aplicativo sem resposta">
+            App Information Item Unresponsive
+        </h3>
+
+        <p data-en="The App Information item displayed version 1.5.7 but did not respond when selected."
+           data-pt="O item Informações do App exibia a versão 1.5.7, mas não respondia ao ser selecionado.">
+            The App Information item displayed version 1.5.7 but did not respond when selected.
+        </p>
+
+        <p data-en="Expected result: the item should open or display the relevant application information."
+           data-pt="Resultado esperado: o item deveria abrir ou exibir as informações pertinentes do aplicativo.">
+            Expected result: the item should open or display the relevant application information.
+        </p>
+    </article>
+</section>
+
+    <section class="section">
+        <p class="eyebrow" data-en="05 / DELIVERABLES" data-pt="05 / ENTREGÁVEIS">05 / DELIVERABLES</p>
+
+        <h2 data-en="Testing documentation." data-pt="Documentação dos testes.">
+            Testing documentation.
+        </h2>
+
+        <p data-en="The testing activity included structured test observations, issue documentation, reproduction steps and overall feedback."
+           data-pt="A atividade de testes incluiu observações estruturadas, documentação de problemas, etapas de reprodução e feedback geral.">
+           The testing activity included structured test observations, issue documentation, reproduction steps and overall feedback.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Caroline Oliveira · Professional Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
